@@ -10,11 +10,13 @@ https://github.com/Hexlet/ru-test-assignments/tree/main/analytics/mts-produktovy
 ---
 
 ## Структура проекта
+```
 mts_product_analys_test/
-├── README.md ← этот файл
-├── task1_ab_test.py ← задача 1: A/B-тест баннера
-├── task2_SQL.py ← задача 2: SQL по транзакциям
-└── task3_retention.py ← задача 3: когортный retention
+├── README.md <- этот файл
+├── task1_ab_test.py <- задача 1: A/B-тест баннера
+├── task2_SQL.py <- задача 2: SQL по транзакциям
+└── task3_retention.py <- задача 3: когортный retention
+```
 
 ## Требования
 - Python 3.8+
